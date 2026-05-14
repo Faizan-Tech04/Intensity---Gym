@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Intensity Gym</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Theme -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dark: '#0f172a',
+            primary: '#22c55e'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gray-100 text-gray-900">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-dark text-white">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <h1 class="text-2xl font-bold text-primary">Intensity Gym</h1>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex gap-8 font-medium">
+      <li><a href="index.html" class="hover:text-primary">Home</a></li>
+      <li><a href="services.html" class="hover:text-primary">Services</a></li>
+      <li><a href="programs.html" class="hover:text-primary">Programs</a></li>
+      <li><a href="gallery.html" class="text-primary">Gallery</a></li>
+      <li><a href="contact.html" class="hover:text-primary">Contact</a></li>
+    </ul>
+
+    <!-- CTA -->
+    <a href="contact.html"
+       class="hidden md:inline-block bg-primary text-dark px-5 py-2 rounded-lg font-semibold
+              transition hover:bg-green-400 hover:scale-105">
+      Join Now
+    </a>
+
+    <!-- Mobile Button -->
+    <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-dark text-white">
+  <ul class="flex flex-col gap-6 px-6 py-6 font-medium">
+    <li><a href="index.html" class="hover:text-primary">Home</a></li>
+    <li><a href="services.html" class="hover:text-primary">Services</a></li>
+    <li><a href="programs.html" class="hover:text-primary">Programs</a></li>
+    <li><a href="gallery.html" class="text-primary">Gallery</a></li>
+    <li><a href="contact.html" class="hover:text-primary">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ================= PAGE HEADER ================= -->
+<section class="bg-dark text-white py-20 text-center">
+  <h2 class="text-4xl md:text-5xl font-bold">
+    Gym <span class="text-primary">Gallery</span>
+  </h2>
+  <p class="mt-4 text-gray-300 max-w-xl mx-auto">
+    A glimpse of our workouts, energy, and transformation.
+  </p>
+</section>
+
+<!-- ================= GALLERY GRID ================= -->
+<section class="py-20">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+      <!-- Image Card -->
+      <div class="overflow-hidden rounded-xl shadow
+                  transition hover:scale-105">
+        <img src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1"
+             class="w-full h-64 object-cover" />
+      </div>
+
+      <div class="overflow-hidden rounded-xl shadow
+                  transition hover:scale-105">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b"
+             class="w-full h-64 object-cover" />
+      </div>
+
+      <div class="overflow-hidden rounded-xl shadow
+                  transition hover:scale-105">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438"
+             class="w-full h-64 object-cover" />
+      </div>
+
+      <div class="overflow-hidden rounded-xl shadow
+                  transition hover:scale-105">
+        <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e"
+             class="w-full h-64 object-cover" />
+      </div>
+
+      <div class="overflow-hidden rounded-xl shadow
+                  transition hover:scale-105">
+        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61"
+             class="w-full h-64 object-cover" />
+      </div>
+
+      <div class="overflow-hidden rounded-xl shadow
+                  transition hover:scale-105">
+        <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2"
+             class="w-full h-64 object-cover" />
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-dark text-gray-300 py-6 text-center">
+  <p>© 2026 Intensity Gym. All rights reserved.</p>
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+  const menuBtn = document.getElementById("menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+
+</body>
+</html>

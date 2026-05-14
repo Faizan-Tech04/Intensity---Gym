@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programs | Intensity Gym</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Theme -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dark: '#0f172a',
+            primary: '#22c55e'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gray-100 text-gray-900">
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="bg-dark text-white">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+      <h1 class="text-2xl font-bold text-primary">Intensity Gym</h1>
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex gap-8 font-medium">
+        <li><a href="index.html" class="hover:text-primary">Home</a></li>
+        <li><a href="services.html" class="hover:text-primary">Services</a></li>
+        <li><a href="programs.html" class="hover:text-primary">Programs</a></li>
+        <li><a href="contact.html" class="hover:text-primary">Contact</a></li>
+        <li><a href="gallery.html" class="hover:text-primary">Gallery</a></li>
+      </ul>
+
+      <!-- Desktop CTA -->
+      <a href="contact.html"
+         class="hidden md:inline-block bg-primary text-dark px-5 py-2 rounded-lg font-semibold
+                transition-all duration-300 hover:bg-green-400 hover:scale-105">
+        Join Now
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" class="md:hidden text-2xl text-white">
+        ☰
+      </button>
+
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-dark text-white">
+    <ul class="flex flex-col gap-6 px-6 py-6 font-medium">
+      <li><a href="index.html" class="hover:text-primary">Home</a></li>
+      <li><a href="services.html" class="hover:text-primary">Services</a></li>
+      <li><a href="programs.html" class="hover:text-primary">Programs</a></li>
+      <li><a href="contact.html" class="hover:text-primary">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ========== PAGE HEADER ========== -->
+  <section class="bg-dark text-white py-20 text-center">
+    <h2 class="text-4xl md:text-5xl font-bold">
+      Membership <span class="text-primary">Programs</span>
+    </h2>
+    <p class="mt-4 text-gray-300 max-w-xl mx-auto">
+      Choose a plan that matches your fitness goals and intensity level.
+    </p>
+  </section>
+
+  <!-- ========== PROGRAMS SECTION ========== -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+        <!-- ===== BASIC PLAN ===== -->
+        <div class="bg-white p-8 rounded-xl shadow text-center
+                    transition-all duration-300
+                    hover:-translate-y-2 hover:shadow-2xl hover:scale-[1.03]">
+
+          <h3 class="text-xl font-bold mb-4">Basic Plan</h3>
+          <p class="text-gray-600 mb-6">
+            Perfect for beginners starting their fitness journey.
+          </p>
+
+          <p class="text-3xl font-bold text-primary mb-6">
+            ₹999 / month
+          </p>
+
+          <ul class="text-gray-600 space-y-2 mb-6">
+            <li>✔ Gym Access</li>
+            <li>✔ Cardio & Weights</li>
+            <li>✔ Locker Facility</li>
+          </ul>
+
+          <a href="contact.html"
+             class="inline-block bg-primary text-dark px-6 py-3 rounded-lg font-semibold
+                    transition-all duration-300 hover:bg-green-400 hover:scale-105">
+            Join Now
+          </a>
+        </div>
+
+        <!-- ===== STANDARD PLAN (POPULAR) ===== -->
+        <div class="bg-dark text-white p-8 rounded-xl shadow text-center scale-105
+                    transition-all duration-300
+                    hover:-translate-y-3 hover:shadow-2xl hover:scale-110">
+
+          <span class="inline-block bg-primary text-dark px-4 py-1 rounded-full text-sm font-semibold mb-4">
+            Most Popular
+          </span>
+
+          <h3 class="text-xl font-bold mb-4">Standard Plan</h3>
+          <p class="text-gray-300 mb-6">
+            Most popular choice for serious training.
+          </p>
+
+          <p class="text-3xl font-bold text-primary mb-6">
+            ₹1,499 / month
+          </p>
+
+          <ul class="space-y-2 mb-6">
+            <li>✔ Gym + Cardio</li>
+            <li>✔ Strength Training</li>
+            <li>✔ Diet Guidance</li>
+          </ul>
+
+          <a href="contact.html"
+             class="inline-block bg-primary text-dark px-6 py-3 rounded-lg font-semibold
+                    transition-all duration-300 hover:bg-green-400 hover:scale-105">
+            Join Now
+          </a>
+        </div>
+
+        <!-- ===== PREMIUM PLAN ===== -->
+        <div class="bg-white p-8 rounded-xl shadow text-center
+                    transition-all duration-300
+                    hover:-translate-y-2 hover:shadow-2xl hover:scale-[1.03]">
+
+          <h3 class="text-xl font-bold mb-4">Premium Plan</h3>
+          <p class="text-gray-600 mb-6">
+            Advanced training with personal attention.
+          </p>
+
+          <p class="text-3xl font-bold text-primary mb-6">
+            ₹2,499 / month
+          </p>
+
+          <ul class="text-gray-600 space-y-2 mb-6">
+            <li>✔ Personal Training</li>
+            <li>✔ Customized Workout</li>
+            <li>✔ Nutrition Support</li>
+          </ul>
+
+          <a href="contact.html"
+             class="inline-block bg-primary text-dark px-6 py-3 rounded-lg font-semibold
+                    transition-all duration-300 hover:bg-green-400 hover:scale-105">
+            Join Now
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="bg-dark text-gray-300 py-6 text-center">
+    <p>© 2026 Intensity Gym. All rights reserved.</p>
+  </footer>
+
+  <!-- ========== HAMBURGER SCRIPT ========== -->
+  <script>
+    const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+  </script>
+
+</body>
+</html>

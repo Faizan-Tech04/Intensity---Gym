@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intensity Gym</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Theme -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dark: '#0f172a',
+            primary: '#22c55e'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gray-100 text-gray-900">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-dark text-white">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <h1 class="text-2xl font-bold text-primary">Intensity Gym</h1>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex gap-8 font-medium">
+      <li><a href="index.html" class="hover:text-primary">Home</a></li>
+      <li><a href="services.html" class="hover:text-primary">Services</a></li>
+      <li><a href="programs.html" class="hover:text-primary">Programs</a></li>
+      <li><a href="contact.html" class="hover:text-primary">Contact</a></li>
+      <li><a href="gallery.html" class="hover:text-primary">Gallery</a></li>
+    </ul>
+
+    <!-- Desktop CTA -->
+    <a href="contact.html"
+       class="hidden md:inline-block bg-primary text-dark px-5 py-2 rounded-lg font-semibold
+              transition hover:bg-green-400 hover:scale-105">
+      Join Now
+    </a>
+
+    <!-- Mobile Button -->
+    <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-dark text-white">
+  <ul class="flex flex-col gap-6 px-6 py-6 font-medium">
+    <li><a href="index.html" class="hover:text-primary">Home</a></li>
+    <li><a href="services.html" class="hover:text-primary">Services</a></li>
+    <li><a href="programs.html" class="hover:text-primary">Programs</a></li>
+    <li><a href="contact.html" class="hover:text-primary">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="bg-dark text-white">
+  <div class="max-w-7xl mx-auto px-6 py-16 md:py-20
+              grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+    <!-- Text -->
+    <div class="order-2 md:order-1 text-center md:text-left">
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight">
+        Train Hard. <br />
+        <span class="text-primary">Live Strong.</span>
+      </h2>
+
+      <p class="mt-5 text-gray-300 text-sm sm:text-base">
+        Intensity Gym is built for those who want real strength,
+        real discipline, and real transformation.
+      </p>
+
+      <div class="mt-7 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+        <a href="programs.html"
+           class="bg-primary text-dark px-6 py-3 rounded-lg font-semibold
+                  transition hover:bg-green-400 hover:scale-105">
+          View Programs
+        </a>
+
+        <a href="contact.html"
+           class="border border-white px-6 py-3 rounded-lg
+                  transition hover:bg-white hover:text-dark hover:scale-105">
+          Contact Us
+        </a>
+      </div>
+    </div>
+
+    <!-- Image -->
+    <div class="order-1 md:order-2">
+      <img
+        src="https://images.unsplash.com/photo-1599058917212-d750089bc07e"
+        alt="Gym Workout"
+        class="w-full max-h-[260px] sm:max-h-[340px] md:max-h-none
+               object-cover rounded-xl shadow-lg"
+      />
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= WHY CHOOSE ================= -->
+<section class="py-20 bg-gray-100">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+      Why Choose <span class="text-primary">Intensity Gym</span>
+    </h2>
+
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+      <div class="bg-white p-6 rounded-xl shadow text-center
+                  transition hover:-translate-y-2 hover:shadow-2xl">
+        <h3 class="text-xl font-semibold mb-3">Expert Trainers</h3>
+        <p class="text-gray-600">Professional guidance for real results.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow text-center
+                  transition hover:-translate-y-2 hover:shadow-2xl">
+        <h3 class="text-xl font-semibold mb-3">Modern Equipment</h3>
+        <p class="text-gray-600">Train with the latest machines.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow text-center
+                  transition hover:-translate-y-2 hover:shadow-2xl">
+        <h3 class="text-xl font-semibold mb-3">Flexible Plans</h3>
+        <p class="text-gray-600">Programs for every fitness level.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES PREVIEW (FIXED IMAGES) ================= -->
+<section class="py-20">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+
+    <h2 class="text-3xl font-bold mb-10">
+      Our <span class="text-primary">Services</span>
+    </h2>
+
+    <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
+
+      <!-- Service Card -->
+      <div class="bg-white rounded-xl shadow overflow-hidden
+                  transition hover:-translate-y-2 hover:shadow-2xl">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b"
+             class="h-40 w-full object-cover" />
+        <div class="p-4 font-semibold">Personal Training</div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow overflow-hidden
+                  transition hover:-translate-y-2 hover:shadow-2xl">
+        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61"
+             class="h-40 w-full object-cover" />
+        <div class="p-4 font-semibold">Strength Training</div>
+      </div>
+
+      <!-- ✅ THIRD IMAGE FIXED -->
+      <div class="bg-white rounded-xl shadow overflow-hidden
+                  transition hover:-translate-y-2 hover:shadow-2xl">
+       <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=800&q=80"
+     class="h-40 w-full object-cover" />
+        <div class="p-4 font-semibold">Weight Loss</div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow overflow-hidden
+                  transition hover:-translate-y-2 hover:shadow-2xl">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438"
+             class="h-40 w-full object-cover" />
+        <div class="p-4 font-semibold">Functional Training</div>
+      </div>
+
+    </div>
+
+    <a href="services.html"
+       class="inline-block mt-10 bg-primary text-dark px-6 py-3 rounded-lg font-semibold
+              transition hover:bg-green-400 hover:scale-105">
+      View All Services
+    </a>
+
+  </div>
+</section>
+
+<!-- ================= TRANSFORMATION SECTION ================= -->
+
+<!-- ================= TRANSFORMATION SECTION ================= -->
+<!-- ================= BEFORE AFTER SLIDER ================= -->
+<section class="py-20 bg-gray-100">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+
+    <h2 class="text-3xl md:text-4xl font-bold mb-12">
+      Real <span class="text-primary">Transformations</span>
+    </h2>
+
+    <div class="max-w-xl mx-auto relative overflow-hidden rounded-xl shadow-lg">
+
+      <!-- After Image -->
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80"
+           class="w-full h-72 object-cover" />
+
+      <!-- Before Image -->
+      <div id="before-img" class="absolute top-0 left-0 h-full overflow-hidden"
+           style="width:50%">
+        <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=800&q=80"
+             class="w-full h-72 object-cover" />
+      </div>
+
+      <!-- Slider -->
+      <input type="range" min="0" max="100" value="50"
+             id="slider"
+             class="absolute bottom-4 left-1/2 -translate-x-1/2 w-3/4 cursor-pointer">
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS SECTION ================= -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+
+    <h2 class="text-3xl md:text-4xl font-bold mb-12">
+      What Our <span class="text-primary">Members Say</span>
+    </h2>
+
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+      <!-- Testimonial Card -->
+      <div class="bg-gray-100 p-6 rounded-xl shadow
+                  transition hover:-translate-y-2 hover:shadow-2xl">
+        <p class="text-gray-700 mb-4">
+          “In just three months, I saw a complete transformation.
+          The trainers are highly supportive and motivating.”
+        </p>
+        <h4 class="font-bold">Aman Khan</h4>
+        <span class="text-sm text-gray-500">Member – 6 Months</span>
+      </div>
+
+      <div class="bg-gray-100 p-6 rounded-xl shadow
+                  transition hover:-translate-y-2 hover:shadow-2xl">
+        <p class="text-gray-700 mb-4">
+          “The environment at Intensity Gym is truly next level.
+          Professional guidance and disciplined training make a huge difference.”
+        </p>
+        <h4 class="font-bold">Rahul Sharma</h4>
+        <span class="text-sm text-gray-500">Member – 1 Year</span>
+      </div>
+
+      <div class="bg-gray-100 p-6 rounded-xl shadow
+                  transition hover:-translate-y-2 hover:shadow-2xl">
+        <p class="text-gray-700 mb-4">
+          “This is the best gym for weight loss.
+          The results are real, visible, and truly motivating.”
+        </p>
+        <h4 class="font-bold">Sneha Patel</h4>
+        <span class="text-sm text-gray-500">Member – 4 Months</span>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= CTA SECTION ================= -->
+<section class="py-20 bg-dark text-white">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+
+    <h2 class="text-3xl md:text-4xl font-bold mb-6">
+      Ready to Start Your <span class="text-primary">Fitness Journey?</span>
+    </h2>
+
+    <p class="text-gray-300 max-w-xl mx-auto mb-10">
+      Talk to our trainers today and take the first step
+      towards a stronger and healthier lifestyle.
+    </p>
+
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="tel:9326885033"
+         class="bg-primary text-dark px-8 py-4 rounded-lg font-semibold
+                transition hover:bg-green-400 hover:scale-105">
+        📞 Call Now
+      </a>
+
+      <a href="https://wa.me/919326885033"
+         target="_blank"
+         class="border border-white px-8 py-4 rounded-lg font-semibold
+                transition hover:bg-white hover:text-dark hover:scale-105">
+        💬 WhatsApp Chat
+      </a>
+    </div>
+
+  </div>
+</section>
+<!-- ================= PROGRAMS PREVIEW ================= -->
+<section class="py-20 bg-gray-100 text-center">
+  <h2 class="text-3xl font-bold mb-6">
+    Membership <span class="text-primary">Programs</span>
+  </h2>
+
+  <a href="programs.html"
+     class="bg-primary text-dark px-6 py-3 rounded-lg font-semibold
+            transition hover:bg-green-400 hover:scale-105">
+    View Programs
+  </a>
+</section>
+
+<!-- ================= BMI CALCULATOR ================= -->
+<section class="py-20 bg-white">
+  <div class="max-w-md mx-auto px-6 text-center">
+
+    <h2 class="text-3xl font-bold mb-6">
+      Check Your <span class="text-primary">BMI</span>
+    </h2>
+
+    <input type="number" id="weight" placeholder="Weight (kg)"
+           class="w-full border p-3 rounded mb-4">
+
+    <input type="number" id="height" placeholder="Height (cm)"
+           class="w-full border p-3 rounded mb-4">
+
+    <button onclick="calculateBMI()"
+            class="w-full bg-primary text-dark py-3 rounded font-semibold
+                   hover:bg-green-400 transition">
+      Calculate BMI
+    </button>
+
+    <p id="bmi-result" class="mt-4 font-semibold"></p>
+
+  </div>
+</section>
+
+<!-- ================= WHATSAPP FLOATING BUTTON ================= -->
+<a href="https://wa.me/919326885033"
+   target="_blank"
+   class="fixed bottom-6 right-6 z-50 bg-green-500 text-white
+          px-4 py-3 rounded-full shadow-lg flex items-center gap-3
+          transition-all duration-300 hover:bg-green-600 hover:scale-110">
+
+  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22"
+       fill="currentColor" viewBox="0 0 16 16">
+    <path d="M13.601 2.326A7.85 7.85 0 0 0 8.004 0C3.588 0 0 3.588 0 8.004a7.9 7.9 0 0 0 1.154 4.113L0 16l3.984-1.154A7.9 7.9 0 0 0 8.004 16c4.416 0 7.996-3.588 7.996-7.996a7.85 7.85 0 0 0-2.399-5.678z"/>
+  </svg>
+
+  <span class="hidden sm:inline font-semibold">
+    Chat on WhatsApp
+  </span>
+</a>
+
+<!-- ================= FAQ SECTION ================= -->
+<section class="py-20 bg-white">
+  <div class="max-w-4xl mx-auto px-6">
+
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+      Frequently Asked <span class="text-primary">Questions</span>
+    </h2>
+
+    <div class="space-y-4">
+
+      <!-- FAQ ITEM -->
+      <div class="border rounded-lg overflow-hidden">
+        <button onclick="toggleFAQ(1)"
+          class="w-full flex justify-between items-center p-5 font-semibold text-left">
+          Do you offer personal training?
+          <span id="icon-1">+</span>
+        </button>
+        <div id="faq-1" class="hidden px-5 pb-5 text-gray-600">
+          Yes, we offer professional personal training programs tailored
+          to individual fitness goals.
+        </div>
+      </div>
+
+      <div class="border rounded-lg overflow-hidden">
+        <button onclick="toggleFAQ(2)"
+          class="w-full flex justify-between items-center p-5 font-semibold text-left">
+          Is there a free trial available?
+          <span id="icon-2">+</span>
+        </button>
+        <div id="faq-2" class="hidden px-5 pb-5 text-gray-600">
+          Yes, we provide a limited free trial so you can experience our
+          training environment before joining.
+        </div>
+      </div>
+
+      <div class="border rounded-lg overflow-hidden">
+        <button onclick="toggleFAQ(3)"
+          class="w-full flex justify-between items-center p-5 font-semibold text-left">
+          Do you provide diet and nutrition guidance?
+          <span id="icon-3">+</span>
+        </button>
+        <div id="faq-3" class="hidden px-5 pb-5 text-gray-600">
+          Basic diet guidance is included in selected programs.
+          Advanced nutrition plans are also available.
+        </div>
+      </div>
+
+      <div class="border rounded-lg overflow-hidden">
+        <button onclick="toggleFAQ(4)"
+          class="w-full flex justify-between items-center p-5 font-semibold text-left">
+          What are the gym timings?
+          <span id="icon-4">+</span>
+        </button>
+        <div id="faq-4" class="hidden px-5 pb-5 text-gray-600">
+          Monday to Saturday: 6:00 AM – 11:00 PM<br>
+          Sunday: 7:00 AM – 2:00 PM
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-dark text-gray-300 py-6 text-center">
+  <p>© 2026 Intensity Gym. All rights reserved.</p>
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+  const menuBtn = document.getElementById("menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+<script>
+  const slider = document.getElementById("slider");
+  const beforeImg = document.getElementById("before-img");
+
+  slider.addEventListener("input", () => {
+    beforeImg.style.width = slider.value + "%";
+  });
+</script>
+
+<script>
+  function calculateBMI() {
+    const w = document.getElementById("weight").value;
+    const h = document.getElementById("height").value / 100;
+
+    if (!w || !h) return;
+
+    const bmi = (w / (h * h)).toFixed(1);
+    document.getElementById("bmi-result").innerText =
+      `Your BMI is ${bmi}`;
+  }
+</script>
+
+<script>
+  function toggleFAQ(id) {
+    const content = document.getElementById(`faq-${id}`);
+    const icon = document.getElementById(`icon-${id}`);
+
+    content.classList.toggle("hidden");
+    icon.textContent = content.classList.contains("hidden") ? "+" : "−";
+  }
+</script>
+</body>
+</html>

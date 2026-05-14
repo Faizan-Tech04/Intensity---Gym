@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | Intensity Gym</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Theme -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dark: '#0f172a',
+            primary: '#22c55e'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gray-100 text-gray-900">
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="bg-dark text-white">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+      <h1 class="text-2xl font-bold text-primary">
+        Intensity Gym
+      </h1>
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex gap-8 font-medium">
+        <li><a href="index.html" class="hover:text-primary">Home</a></li>
+        <li><a href="services.html" class="hover:text-primary">Services</a></li>
+        <li><a href="programs.html" class="hover:text-primary">Programs</a></li>
+        <li><a href="contact.html" class="hover:text-primary">Contact</a></li>
+        <li><a href="gallery.html" class="hover:text-primary">Gallery</a></li>
+      </ul>
+
+      <!-- Desktop CTA -->
+      <a href="contact.html"
+         class="hidden md:inline-block bg-primary text-dark px-5 py-2 rounded-lg font-semibold
+                transition hover:bg-green-400 hover:scale-105">
+        Join Now
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" class="md:hidden text-2xl text-white">
+        ☰
+      </button>
+
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-dark text-white">
+    <ul class="flex flex-col gap-6 px-6 py-6 font-medium">
+      <li><a href="index.html" class="hover:text-primary">Home</a></li>
+      <li><a href="services.html" class="hover:text-primary">Services</a></li>
+      <li><a href="programs.html" class="hover:text-primary">Programs</a></li>
+      <li><a href="contact.html" class="hover:text-primary">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ========== PAGE HEADER ========== -->
+  <section class="bg-dark text-white py-20 text-center">
+    <h2 class="text-4xl md:text-5xl font-bold">
+      Our <span class="text-primary">Services</span>
+    </h2>
+    <p class="mt-4 text-gray-300 max-w-xl mx-auto">
+      Everything you need to build strength, confidence, and a powerful body.
+    </p>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+        <!-- Service Card -->
+        <div class="bg-white p-6 rounded-xl shadow
+                    transition-all duration-300
+                    hover:-translate-y-2 hover:shadow-2xl hover:scale-[1.03]">
+          <h3 class="text-xl font-semibold mb-3">Personal Training</h3>
+          <p class="text-gray-600">
+            One-on-one coaching focused on your personal fitness goals.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow
+                    transition-all duration-300
+                    hover:-translate-y-2 hover:shadow-2xl hover:scale-[1.03]">
+          <h3 class="text-xl font-semibold mb-3">Strength Training</h3>
+          <p class="text-gray-600">
+            Build muscle and power with structured strength programs.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow
+                    transition-all duration-300
+                    hover:-translate-y-2 hover:shadow-2xl hover:scale-[1.03]">
+          <h3 class="text-xl font-semibold mb-3">Weight Loss Programs</h3>
+          <p class="text-gray-600">
+            Fat-burning workouts combined with smart training routines.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow
+                    transition-all duration-300
+                    hover:-translate-y-2 hover:shadow-2xl hover:scale-[1.03]">
+          <h3 class="text-xl font-semibold mb-3">Cardio Training</h3>
+          <p class="text-gray-600">
+            Improve endurance, stamina, and heart health.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow
+                    transition-all duration-300
+                    hover:-translate-y-2 hover:shadow-2xl hover:scale-[1.03]">
+          <h3 class="text-xl font-semibold mb-3">Functional Training</h3>
+          <p class="text-gray-600">
+            Real-life movement training for strength and flexibility.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow
+                    transition-all duration-300
+                    hover:-translate-y-2 hover:shadow-2xl hover:scale-[1.03]">
+          <h3 class="text-xl font-semibold mb-3">Diet Guidance</h3>
+          <p class="text-gray-600">
+            Basic nutrition guidance to support your fitness journey.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="bg-dark text-gray-300 py-6 text-center">
+    <p>© 2026 Intensity Gym. All rights reserved.</p>
+  </footer>
+
+  <!-- ========== HAMBURGER SCRIPT ========== -->
+  <script>
+    const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+  </script>
+
+</body>
+</html>
